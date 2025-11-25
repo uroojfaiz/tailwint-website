@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="style.css">
+    <title>Hospital</title>
+</head>
+<body>
+    <!-- navbar -->
+     
+
+<nav class="bg-neutral-primary static w-full z-20 top-0 start-0">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="./logo.png" class="h-10 w-30" alt="Flowbite Logo" />
+     
+  </a>
+  <div class="inline-flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+      <button type="button" class="text-white bg-blue-400 rounded bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-3 py-2 focus:outline-none">Join Us</button>
+      <button data-collapse-toggle="navbar-cta" type="button" class="inline-flex items-center p-2 w-9 h-9 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-cta" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+  </div>
+  <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-cta">
+    <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+      <li>
+        <a href="#home" class=" nav-item block py-2 px-3  bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a>
+      </li>
+      <li>
+        <a href="#about" class="nav-item block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent" >About</a>
+      </li>
+      <li>
+        <a href="#doctors" class="nav-item block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Find Doctors</a>
+      </li>
+      <li>
+        <a href="#blog" class=" nav-item block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent" >Blog</a>
+      </li>
+      <li>
+        <a href="#services" class=" nav-item block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Services</a>
+      </li>
+      <li>
+        <a href="#contant" class="nav-item block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact</a>
+      </li>
+    </ul>
+  </div>
+  </div>
+</nav>
+
+<!-- hero section -->
+ <section id="home" class="text-gray-600 body-font">
+  <div class="container mx-auto flex px-5 py-38 md:flex-row flex-col items-center">
+    <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900">Your <span class="bg-gradient-to-r from-blue-500 via-blue-300 to-blue-200 bg-clip-text text-transparent">trusted partner</span><br> in digital healthcare.</h1>
+      <p class="mb-8 leading-relaxed"><span class="text-blue-400">Empowering Your Health at Every Step.</span> Experience personalized medical care from the comfort of your home. Connect with <span class="text-blue-400">certified doctors</span> , or manage prescriptions, and schedule appointments with ease. Ready to take control of your health? <span class="text-blue-400">Get Started</span> or Book an Appointment today.</p>
+      <div class="flex w-full md:justify-start justify-center items-end">
+       
+        <button class="inline-flex text-white bg-blue-500 border-0 py-2 px-6 focus:outline-none hover:bg-blue-700 rounded text-lg">Book an appointment</button>
+      </div>
+      <p class="text-sm mt-2 text-gray-500 mb-8 w-full">Neutra shabby chic ramps, viral fixie.</p>
+      <div class="flex lg:flex-row md:flex-col ">
+        
+        <button class="bg-gray-100 inline-flex py-3 px-7 rounded-lg items-center lg:ml-4 md:ml-0 ml-4 md:mt-4 mt-0 lg:mt-0 hover:bg-gray-200 focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-6 h-6" viewBox="0 0 305 305">
+            <path d="M40.74 112.12c-25.79 44.74-9.4 112.65 19.12 153.82C74.09 286.52 88.5 305 108.24 305c.37 0 .74 0 1.13-.02 9.27-.37 15.97-3.23 22.45-5.99 7.27-3.1 14.8-6.3 26.6-6.3 11.22 0 18.39 3.1 25.31 6.1 6.83 2.95 13.87 6 24.26 5.81 22.23-.41 35.88-20.35 47.92-37.94a168.18 168.18 0 0021-43l.09-.28a2.5 2.5 0 00-1.33-3.06l-.18-.08c-3.92-1.6-38.26-16.84-38.62-58.36-.34-33.74 25.76-51.6 31-54.84l.24-.15a2.5 2.5 0 00.7-3.51c-18-26.37-45.62-30.34-56.73-30.82a50.04 50.04 0 00-4.95-.24c-13.06 0-25.56 4.93-35.61 8.9-6.94 2.73-12.93 5.09-17.06 5.09-4.64 0-10.67-2.4-17.65-5.16-9.33-3.7-19.9-7.9-31.1-7.9l-.79.01c-26.03.38-50.62 15.27-64.18 38.86z"></path>
+            <path d="M212.1 0c-15.76.64-34.67 10.35-45.97 23.58-9.6 11.13-19 29.68-16.52 48.38a2.5 2.5 0 002.29 2.17c1.06.08 2.15.12 3.23.12 15.41 0 32.04-8.52 43.4-22.25 11.94-14.5 17.99-33.1 16.16-49.77A2.52 2.52 0 00212.1 0z"></path>
+          </svg>
+          <span class="ml-4 flex items-start flex-col leading-none">
+           <img src="./Group 10.png" >
+          </span>
+        </button>
+      </div>
+    </div>
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
+      <img class="object-cover object-center rounded w-100 h-100 shadow-2xl p-6" alt="hero" src="./Group 1.png">
+    </div>
+  </div>
+</section>
+<!-- contant box -->
+ <section id="blog" class="text-gray-600 body-font">
+  <div class="container mx-auto py-9 px-4 md:px-6 lg:px-8 border-3 border-blue-400 rounded-xl shadow-2xl max-w-4xl">
+    <div class="flex flex-col text-center w-full mb-12">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-4 text-blue-600 transition-transform duration-500 ease-in-out hover:scale-105">
+        Easily book an appointment in 3 simple steps.
+      </h1>
+    </div>
+    <div class="flex flex-col md:flex-row flex-wrap justify-center md:justify-between gap-4">
+
+      <!-- Email -->
+      <div class="relative w-full md:w-52 transition-transform duration-300 ease-in-out hover:scale-105">
+        <label for="full-name" class="leading-7 text-sm text-gray-600">📧 Email Address</label>
+        <input type="text" id="full-name" name="full-name" placeholder="Enter Your Email Address" class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-2 px-3 leading-8 transition-all duration-300 ease-in-out hover:ring-blue-400">
+      </div>
+
+      <!-- Contact Number -->
+      <div class="relative w-full md:w-52 transition-transform duration-300 ease-in-out hover:scale-105">
+        <label for="email" class="leading-7 text-sm text-gray-600">📞 Contact Number</label>
+        <input type="text" id="email" name="email" placeholder="Enter Your Contact Number" class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-2 px-3 leading-8 transition-all duration-300 ease-in-out hover:ring-blue-400">
+      </div>
+
+      <!-- Date -->
+      <div class="relative w-full md:w-52 transition-transform duration-300 ease-in-out hover:scale-105">
+        <label for="date" class="leading-7 text-sm text-gray-600">📅 Date of Appointment</label>
+        <input type="text" id="date" name="date" placeholder="Select Date of Appointment" class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-2 px-3 leading-8 transition-all duration-300 ease-in-out hover:ring-blue-400">
+      </div>
+
+      <!-- Book Button -->
+      <div class="w-200 h-12 mt-7 md:w-auto flex justify-center md:justify-start">
+        <button class="text-white bg-blue-500 border-0 py-2 px-6 rounded text-lg mt-2 md:mt-0 transition-transform duration-300 ease-in-out hover:scale-105 hover:bg-blue-600 shadow-md hover:shadow-lg">
+          Book
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- cards -->
+ <section class="text-gray-600 body-font" id="services">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap w-full mb-20 flex-col items-center text-center">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-gray-900">Top <span class="bg-gradient-to-l from-blue-600 via-blue-400 to-blue-300 bg-clip-text text-transparent"> services</span>  we offer</h1>
+      <p class="lg:w-1/2 w-full leading-relaxed mt-5 text-gray-500">In today’s fast-paced world, your health deserves the utmost attention and convenience. That’s why HealNet offers a suite of integrated services designed to cater to your healthcare needs digitally:</p>
+    </div>
+    <div class="flex flex-wrap -m-4 ">
+      <div class="xl:w-190 md:w-1/2 p-4 mx-2 border-1 border-blue-400 rounded-lg shadow-xl">
+        <div class="">
+          <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500 mb-4">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+          </div>
+          <h2 class="text-lg text-blue-600 font-medium title-font mb-2">Online Consultations</h2>
+          <p class="leading-relaxed text-base">Consult with top doctors across various specialties via video or chat communication. It’s totally secure, private, and convenient. Choose the best time for an in-person visit with our easy-to-use scheduling system, or proceed with our online consultation.</p>
+        </div>
+      </div>
+     
+      <div class="xl:w-114  md:w-1/3 p-4 mx-2 border-1 border-blue-400 rounded-lg shadow-xl">
+        <div>
+          <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500 mb-4">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24">
+              <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <h2 class="text-lg text-blue-600 font-medium title-font mb-2">Booking Appointments</h2>
+          <p class="leading-relaxed text-base">Choose the best time for an in-person visit with our easy-to-use scheduling system, or proceed with our online consultation features.</p>
+        </div>
+      </div>
+      <div class="xl:w-100 md:w-1/3 p-2 mx-2 mt-5 border-1 border-blue-400 rounded-lg shadow-xl">
+        <div >
+          <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500 mb-4">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24">
+              <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"></path>
+            </svg>
+          </div>
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-2">Prescriptions</h2>
+          <p class="leading-relaxed text-base">Receive and renew prescriptions digitally after your consultation with our specialists .</p>
+        </div>
+      </div>
+      <div class="xl:w-100 md:w-1/2 p-4 mt-5 mx-2  border-1 border-blue-400 rounded-lg shadow-xl">
+        <div >
+          <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500 mb-4">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24">
+              <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+            </svg>
+          </div>
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-2">Medical Notes</h2>
+          <p class="leading-relaxed text-base">Obtain necessary medical notes for work or school with only a few clicks of hassle.</p>
+        </div>
+      </div>
+      <div class="xl:w-100 md:w-1/2 p-4 mx-2 mt-5 border-1 border-blue-400 rounded-lg shadow-xl">
+        <div>
+          <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500 mb-4">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-2">Medicine Refills</h2>
+          <p class="leading-relaxed text-base">Skip the pharmacy queues and save time + energy by ordering medicine refills online.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- card iamge -->
+
+ <section id="about" class="text-gray-600 body-font">
+  <div class="container mx-auto flex flex-col md:flex-row items-center px-5 py-14 border border-blue-400 rounded-lg shadow-2xl p-6 max-w-7xl">
+    
+    <!-- Image -->
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0">
+      <img class="object-cover w-full md:w-80 h-72 md:h-75 rounded-lg" alt="HealNet Story" src="./Female doc.png">
+    </div>
+    
+    <!-- Text Content -->
+    <div class="lg:flex-grow md:w-1/2 lg:pl-12 md:pl-8 flex flex-col md:items-start md:text-left items-center text-center">
+      <h1 class="text-2xl md:text-3xl font-bold mb-4">
+        <span class="bg-gradient-to-r from-blue-600 via-blue-400 to-blue-300 bg-clip-text text-transparent">HealNet’s Story:</span> Get to know us
+      </h1>
+      <p class="mb-8 text-gray-700 leading-relaxed text-base md:text-lg">
+        HealNet is more than just an online medical service; it’s a movement towards accessible, efficient, and compassionate healthcare for all. Founded by a team of visionary doctors, healthcare professionals, and technology experts, we are driven by the mission to deliver exceptional medical care directly to you, no matter where you are. Our platform is built on the pillars of trust, innovation, and patient-centricity, ensuring that every interaction is personalized and every treatment plan is tailored to your unique needs. With a network of licensed practitioners from diverse medical fields, we guarantee comprehensive care that’s just a click away.
+      </p>
+      <div class="flex justify-center md:justify-start">
+        <button class="inline-flex items-center text-white bg-blue-500 border-0 py-2 px-6 rounded-lg hover:bg-blue-600 transition duration-300 ease-in-out text-lg">
+          Learn more about us
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  step section -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Center Heading -->
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
+        How <span class="bg-gradient-to-l to-blue-600 via-blue-400 to-blue-350 bg-clip-text text-transparent">Our Platform</span>  Works
+      </h2>
+      <p class="mt-4 text-gray-600 leading-relaxed text-base sm:text-lg">
+        Our platform makes your workflow smooth, fast, and effortless by guiding you through simple steps. 
+        With powerful tools and a user-friendly interface, you can complete tasks faster and achieve your goals.
+      </p>
+    </div>
+
+    <!-- Steps + Image -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+
+      <!-- Left side steps with connecting line -->
+      <div class="relative pl-8">
+
+        <!-- Vertical line -->
+        <div class="absolute left-14 top-0 bottom-0 w-1 bg-blue-200 rounded-full"></div>
+
+        <div class="space-y-12">
+
+          <!-- Step 1 -->
+          <div class="relative flex items-start gap-6">
+            <div class="relative z-10 w-20 h-14 flex items-center justify-center rounded-[1000px] bg-blue-600 text-white text-xl font-bold">
+              1
+            </div>
+            <p class="text-gray-700 text-lg pt-2">
+              Create your account and instantly access all essential tools with a smooth onboarding process.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="relative flex items-start gap-6">
+            <div class="relative z-10 w-18 h-14 flex items-center justify-center rounded-full bg-blue-600 text-white text-xl font-bold">
+              2
+            </div>
+            <p class="text-gray-700 text-lg pt-2">
+              Customize your preferences and set up your personal workspace quickly and easily.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="relative flex items-start gap-6">
+            <div class="relative z-10 w-17 h-14 flex items-center justify-center rounded-full bg-blue-600 text-white text-xl font-bold">
+              3
+            </div>
+            <p class="text-gray-700 text-lg pt-2">
+              Start using powerful features designed to boost your productivity immediately.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right side image -->
+      <div class="relative flex justify-center md:justify-end ">
+        <div class="absolute inset-0  rounded-3xl"></div>
+        <img
+          src="./Doctor-PNG-Images 1.png"
+          class="relative rounded-3xl shadow-lg border-4 border-white max-w-200 h-auto mr-40"
+          alt="Platform preview"
+        />
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!--  -->
+<!-- Include AOS CSS & JS in head -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+
+<!-- Fancy Patient Testimonials Section -->
+<section class="bg-gray-50 py-20">
+  <div class="container mx-auto px-5">
+    <!-- Heading -->
+    <div class="text-center mb-12" data-aos="fade-up">
+      <h2 class="text-4xl font-bold text-gray-900 mb-2 bg-gradient-to-r from-blue-600 via-blue-400 to-blue-300 bg-clip-text text-transparent">Patient Testimonials</h2>
+      <p class="text-black font-bold text-lg max-w-xl mx-auto"> 
+        From those who have carefully taken care… 10-15 years of experience in delivering quality healthcare.
+      </p>
+    </div>
+
+    <!-- Top two testimonial cards -->
+    <div class="grid md:grid-cols-2 gap-8 mb-12">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-xl border-2 border-blue-400 shadow-lg p-6 flex items-center transform transition duration-500 hover:scale-105 hover:shadow-2xl" data-aos="fade-right">
+        <img src="./istockphoto-1987655119-612x612.jpg" alt="Patient" class="w-20 h-20 rounded-full object-cover mr-4 transition duration-500 hover:scale-110 hover:rotate-3">
+        <div>
+          <p class="text-gray-700 mb-2 text-sm">“Amazing service! The doctors were very caring and attentive. Highly recommended.”</p>
+          <h4 class="text-gradient font-semibold text-sm bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-blue-300">John Doe</h4>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-white rounded-xl border-2 border-blue-400 shadow-lg p-6 flex items-center transform transition duration-500 hover:scale-105 hover:shadow-2xl" data-aos="fade-left">
+        <img src="./images (4).jpeg" alt="Patient" class="w-20 h-20 rounded-full object-cover mr-4 transition duration-500 hover:scale-110 hover:-rotate-3">
+        <div>
+          <p class="text-gray-700 mb-2 text-sm">“Professional and friendly staff. Felt safe and well cared for during my treatment.”</p>
+          <h4 class="text-gradient font-semibold text-sm bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-blue-300">Jane Smith</h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats boxes -->
+    <div class="grid md:grid-cols-4 sm:grid-cols-2 gap-6 mb-12 text-center">
+      <div class="bg-white rounded-xl p-6 shadow-lg transform transition duration-500 hover:scale-110 hover:bg-gradient-to-r hover:from-blue-500 hover:to-blue-300 hover:text-white" data-aos="zoom-in">
+        <h3 class="text-2xl font-bold bg-blue-600 to-blue-600 via-blue-400 from-blue-600 to-blue-300 bg-clip-text text-transparent">₹10,000+</h3>
+        <p class="text-gray-600 text-sm mt-1">Successful Cases</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow-lg transform transition duration-500 hover:scale-110 hover:bg-gradient-to-r hover:from-blue-500 hover:to-blue-300 hover:text-white" data-aos="zoom-in" data-aos-delay="100">
+        <h3 class="text-2xl font-bold bg-blue-600 to-blue-600 via-blue-400 from-blue-600 to-blue-300 bg-clip-text text-transparent">2,500+</h3>
+        <p class="text-gray-600 text-sm mt-1">Happy Patients</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow-lg transform transition duration-500 hover:scale-110 hover:bg-gradient-to-r hover:from-blue-500 hover:to-blue-300 hover:text-white" data-aos="zoom-in" data-aos-delay="200">
+        <h3 class="text-2xl font-bold bg-blue-600 to-blue-600 via-blue-400 from-blue-600 to-blue-300 bg-clip-text text-transparent">98%</h3>
+        <p class="text-gray-600 text-sm mt-1">Satisfaction Rate</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow-lg transform transition duration-500 hover:scale-110 hover:bg-gradient-to-r hover:from-blue-500 hover:to-blue-300 hover:text-white" data-aos="zoom-in" data-aos-delay="300">
+        <h3 class="text-2xl font-bold bg-blue-600 to-blue-600 via-blue-400 from-blue-600 to-blue-300 bg-clip-text text-transparent">15+</h3>
+        <p class="text-gray-600 text-sm mt-1">Years of Experience</p>
+      </div>
+    </div>
+
+    <!-- Bottom two testimonial cards -->
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Card 3 -->
+      <div class="bg-white rounded-xl border-2 border-blue-400 shadow-lg p-6 flex items-center transform transition duration-500 hover:scale-105 hover:shadow-2xl" data-aos="fade-right">
+        <img src="./download (7).jpeg" alt="Patient" class="w-20 h-20 rounded-full object-cover mr-4 transition duration-500 hover:scale-110 hover:rotate-3">
+        <div>
+          <p class="text-gray-700 mb-2 text-sm">“The staff made me feel at home. Very professional and caring team.”</p>
+          <h4 class="text-gradient font-semibold text-sm bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-blue-300">Robert Brown</h4>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="bg-white rounded-xl border-2 border-blue-400 shadow-lg p-6 flex items-center transform transition duration-500 hover:scale-105 hover:shadow-2xl" data-aos="fade-left">
+        <img src="./face-portrait-manager-happy-black-600nw-2278812777.webp" alt="Patient" class="w-20 h-20 rounded-full object-cover mr-4 transition duration-500 hover:scale-110 hover:-rotate-3">
+        <div>
+          <p class="text-gray-700 mb-2 text-sm">“Highly recommend! Friendly, professional, and very caring staff.”</p>
+          <h4 class="text-gradient font-semibold text-sm bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-blue-300">Emily White</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  -->
+
+<section id="doctors" class="text-gray-600 body-font">
+  <div class="container mx-auto px-5 py-24">
+    <!-- Section Heading -->
+    <div class="flex flex-col text-center w-full mb-16">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-4 text-gray-900 tracking-widest bg-gradient-to-l from-blue-50 via-blue-500 to-blue-300 bg-clip-text text-transparent">Masters of Medicine</h1>
+      <p class="lg:w-2/3 mx-auto text-gray-500 text-base">
+        Discover the journey and expertise of our leading medical professionals, who bring years of dedicated experience to provide the best care for every patient.
+      </p>
+    </div>
+
+    <!-- Doctor Cards -->
+    <div class="flex flex-col space-y-10">
+      
+      <!-- Doctor 1 Card -->
+      <div class="flex flex-col md:flex-row items-center bg-blue-600 p-6 rounded-lg shadow-xl relative overflow-hidden group max-w-3xl mx-auto">
+        <!-- Image -->
+        <img src="./Female doc.png" alt="Doctor Sara Jashan" class="w-44 h-44 md:w-48 md:h-48 rounded-lg object-cover -ml-10 group-hover:scale-105 transition-transform duration-300">
+
+        <!-- Text -->
+        <div class="flex flex-col md:pl-8 mt-4 md:mt-0 text-center md:text-left text-white">
+          <h2 class="text-xl font-semibold">Doctor Sara Jashan</h2>
+          <p class="mt-2 mb-4">
+            Dr. Sara Jashan has dedicated over 15 years to patient care, specializing in family medicine and internal health. Her compassionate approach ensures every patient feels supported and understood during their medical journey.
+          </p>
+          <!-- Book Appointment Button -->
+          <button class="inline-flex items-center bg-white text-blue-600 font-semibold px-2 py-2 rounded-lg hover:bg-blue-400 hover:text-white transition-all duration-200 w-50">
+            <svg class=" h-4 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h2l3 7-1 4 2 2 4-1 7 3v2a1 1 0 01-1 1h-1C5 21 3 19 3 19V6a1 1 0 011-1z"></path>
+            </svg>
+            Book Appointment
+          </button>
+        </div>
+      </div>
+
+      <!-- Doctor 2 Card -->
+      <div class="flex flex-col md:flex-row items-center bg-blue-600 p-6 rounded-lg shadow-xl relative overflow-hidden group max-w-3xl mx-auto">
+        <!-- Image -->
+        <img src="./Doctor-PNG-Images 1.png" alt="Doctor Maar Li" class="w-44 h-44 md:w-48 md:h-48 rounded-lg object-cover -ml-10 group-hover:scale-105 transition-transform duration-300">
+
+        <!-- Text -->
+        <div class="flex flex-col md:pl-8 mt-4 md:mt-0 text-center md:text-left text-white">
+          <h2 class="text-xl font-semibold">Doctor Maar Li</h2>
+          <p class="mt-2 mb-4">
+            Dr. Maar Li brings over 12 years of experience in pediatric care. His meticulous attention to detail and patient-first philosophy ensures top-notch treatment and peace of mind for families and children alike.
+          </p>
+          <!-- Book Appointment Button -->
+          <button class="inline-flex items-center bg-white text-blue-600 font-semibold px-4 py-2 rounded-lg hover:bg-blue-200 hover:text-white transition-all duration-200 w-50">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h2l3 7-1 4 2 2 4-1 7 3v2a1 1 0 01-1 1h-1C5 21 3 19 3 19V6a1 1 0 011-1z"></path>
+            </svg>
+            Book Appointment
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- form -->
+ <section class="text-gray-600 body-font" id="contant">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-col text-center w-full mb-12">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-4 text-gray-900">Reach our <span class="bg-gradient-to-r from-blue-600 via-blue-400 to-blue-300 bg-clip-text text-transparent">Help Desk</span> for support</h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base">Questions? Need assistance? Our dedicated support team is here to help you every step of the way:</p>
+    </div>
+    <div class="flex lg:w-2/3 w-full sm:flex-row flex-col mx-auto px-8 sm:space-x-4 sm:space-y-0 space-y-4 sm:px-0 items-end">
+      <div class="relative flex-grow w-full">
+       
+        <input type="text" id="full-name" name="full-name" placeholder="🙍‍♂️Enter Your First Name" class="w-full bg-white bg-opacity-50 rounded-lg border border-blue-300 focus:border-blue-5800 focus:bg-transparent focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+      </div>
+      <div class="relative flex-grow w-full">
+        
+        <input type="email" id="email" name="email" placeholder="📧Enter Your Email Address" class="w-full bg-white bg-opacity-50 rounded-lg border border-blue-300 focus:border-blue-800 focus:bg-transparent focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+      </div>
+      <button class="text-white bg-blue-500 border-0 py-2 px-8 focus:outline-none hover:bg-blue-600 rounded text-lg">Contant</button>
+    </div>
+  </div>
+</section>
+<!-- footer -->
+
+
+
+<footer class="bg-blue-100">
+    <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div class="md:flex md:justify-between">
+          <div class="mb-6 md:mb-0">
+              <a href="https://flowbite.com/" class="flex items-center">
+                  <img src="./Group 23.png" class="h-20 w-20 me-3" alt="FlowBite Logo" />
+                  <p class="mx-auto mt-40 ml-[-90px]">Experience personalized medical <br> care from the comfort of your home.</p>
+                 
+              </a>
+          </div>
+          <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3 mt-20 mx-auto ">
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase text-blue-700">Resources</h2>
+                  <ul class="text-body font-medium">
+                      <li class="mb-4">
+                          <a href="https://flowbite.com/" class="hover:underline">Flowbite</a>
+                      </li>
+                      <li>
+                          <a href="https://tailwindcss.com/" class="hover:underline">Tailwind CSS</a>
+                      </li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase text-blue-700">Follow us</h2>
+                  <ul class="text-body font-medium">
+                      <li class="mb-4">
+                          <a href="https://github.com/themesberg/flowbite" class="hover:underline ">Github</a>
+                      </li>
+                      <li>
+                          <a href="https://discord.gg/4eeurUVvTy" class="hover:underline">Discord</a>
+                      </li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase text-blue-700">Legal</h2>
+                  <ul class="text-body font-medium">
+                      <li class="mb-4">
+                          <a href="#" class="hover:underline">Privacy Policy</a>
+                      </li>
+                      <li>
+                          <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                      </li>
+                  </ul>
+              </div>
+          </div>
+      </div>
+      <hr class="my-6 border-blue-400 sm:mx-auto lg:my-8 " />
+      <div class="sm:flex sm:items-center sm:justify-between">
+          <span class="text-sm text-body sm:text-center">© 2023 <a href="https://flowbite.com/" class="hover:underline">HealthCare™</a>. All Rights Reserved.
+          </span>
+          <div class="flex mt-4 sm:justify-center sm:mt-0">
+            <a href="#" class="text-body hover:text-heading">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">Facebook page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M18.942 5.556a16.3 16.3 0 0 0-4.126-1.3 12.04 12.04 0 0 0-.529 1.1 15.175 15.175 0 0 0-4.573 0 11.586 11.586 0 0 0-.535-1.1 16.274 16.274 0 0 0-4.129 1.3 17.392 17.392 0 0 0-2.868 11.662 15.785 15.785 0 0 0 4.963 2.521c.41-.564.773-1.16 1.084-1.785a10.638 10.638 0 0 1-1.706-.83c.143-.106.283-.217.418-.331a11.664 11.664 0 0 0 10.118 0c.137.114.277.225.418.331-.544.328-1.116.606-1.71.832a12.58 12.58 0 0 0 1.084 1.785 16.46 16.46 0 0 0 5.064-2.595 17.286 17.286 0 0 0-2.973-11.59ZM8.678 14.813a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.918 1.918 0 0 1 1.8 2.047 1.929 1.929 0 0 1-1.8 2.045Zm6.644 0a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.919 1.919 0 0 1 1.8 2.047 1.93 1.93 0 0 1-1.8 2.045Z"/></svg>
+                <span class="sr-only">Discord community</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"/></svg>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">GitHub account</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 10 10A10.009 10.009 0 0 0 12 2Zm6.613 4.614a8.523 8.523 0 0 1 1.93 5.32 20.093 20.093 0 0 0-5.949-.274c-.059-.149-.122-.292-.184-.441a23.879 23.879 0 0 0-.566-1.239 11.41 11.41 0 0 0 4.769-3.366ZM10 3.707a8.82 8.82 0 0 1 2-.238 8.5 8.5 0 0 1 5.664 2.152 9.608 9.608 0 0 1-4.476 3.087A45.755 45.755 0 0 0 10 3.707Zm-6.358 6.555a8.57 8.57 0 0 1 4.73-5.981 53.99 53.99 0 0 1 3.168 4.941 32.078 32.078 0 0 1-7.9 1.04h.002Zm2.01 7.46a8.51 8.51 0 0 1-2.2-5.707v-.262a31.641 31.641 0 0 0 8.777-1.219c.243.477.477.964.692 1.449-.114.032-.227.067-.336.1a13.569 13.569 0 0 0-6.942 5.636l.009.003ZM12 20.556a8.508 8.508 0 0 1-5.243-1.8 11.717 11.717 0 0 1 6.7-5.332.509.509 0 0 1 .055-.02 35.65 35.65 0 0 1 1.819 6.476 8.476 8.476 0 0 1-3.331.676Zm4.772-1.462A37.232 37.232 0 0 0 15.113 13a12.513 12.513 0 0 1 5.321.364 8.56 8.56 0 0 1-3.66 5.73h-.002Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">Dribbble account</span>
+            </a>
+          </div>
+      </div>
+    </div>
+</footer>
+
+
+
+</body>
+ </html> 
